@@ -34,13 +34,50 @@
     </header>
 
     <main>
-      <h1>INDBERET</h1>
+      <h1>Indberet din mistet husnøgle</h1>
       <section id="form-section">
         <article id="form-info">
           <h2>Overskrift</h2>
           <p>Tekst</p>
         </article>
-        <form id="webform"></form>
+
+        <form id="webform">
+          <fieldset>
+            <legend>
+              <h2>Hvem er du?</h2>
+            </legend>
+
+            Fulde navn
+            <label for="fulde_navn">
+              <input type="text" name="fulde_navn" id="fulde_navn" />
+            </label>
+
+            Adresse
+            <label for="adresse">
+              <input type="adresse" name="adresse" id="adresse" />
+            </label>
+
+            Dato du mistede din nøgle
+            <label for="dato">
+              <input type="date" name="dato" id="dato" value="2017-01-01" min="2005-01-01" max="2019-01-01" />
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend><h2>Beskriv din nøgle</h2></legend>
+            Hvilken slags nøgle har du?
+
+            <label for="klassisk_nogle">
+              <input type="radio" name="nogle_type" id="klassisk_nogle" value="klassisk_nogle" />
+              Klassisk nøgle
+            </label>
+
+            <label for="elektronisk_chip">
+              <input type="radio" name="nogle_type" id="elektronisk_chip" value="elektronisk_chip" />
+              elektronisk chip
+            </label>
+          </fieldset>
+        </form>
       </section>
       <section id="form-summary">
         <h2>Summary</h2>
