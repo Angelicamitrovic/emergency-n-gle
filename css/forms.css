@@ -160,3 +160,16 @@ select {
 textarea {
   padding: 10px;
 }
+
+.hidden {
+  display: none;
+}
+
+.form-group:has(:user-invalid) {
+  textarea,
+  select,
+  date {
+    outline: 3px solid #f005;
+    border-color: darkred;
+  }
+}

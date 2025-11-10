@@ -53,3 +53,21 @@ form.addEventListener("invalid", cancelPopup, true);
 
 // lyt efter submit-event og kør funktion
 form.addEventListener("submit", handleSubmit);
+
+function aabenBeskrivelse() {
+  // 1. Få fat i radioknapperne og containeren
+  const jaRadio = document.getElementById("ja");
+  const beskrivContainer = document.getElementById("beskriv-container");
+
+  // 2. Tjek om 'Ja'-knappen er valgt
+  if (jaRadio.checked) {
+    // Hvis 'Ja' er valgt: Vis containeren ved at fjerne 'hidden' klassen
+    beskrivContainer.classList.remove("hidden");
+  } else {
+    // Hvis 'Nej' er valgt (eller intet er valgt): Skjul containeren ved at tilføje 'hidden' klassen
+    beskrivContainer.classList.add("hidden");
+  }
+}
+
+document.getElementById("ja").addEventListener("change", aabenBeskrivelse);
+document.getElementById("nej").addEventListener("change", aabenBeskrivelse);

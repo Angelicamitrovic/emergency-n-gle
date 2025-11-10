@@ -41,7 +41,7 @@
           <!-- <p>Udfyld fomularen her, så kontakter vi dig hvis vi finder din nøgle.</p> -->
         </article>
 
-        <form id="webform">
+        <form aria-label="Emergency Site form" id="webform">
           <div>
             <fieldset>
               <legend>
@@ -50,25 +50,26 @@
 
               <div class="form-group">
                 <label for="fulde_navn">Fulde navn</label>
-                <input placeholder="skriv her..." type="text" name="fulde_navn" id="fulde_navn" required />
-                <p class="error-message">Please enter a value</p>
+                <input placeholder="skriv her..." type="text" name="fulde_navn" id="fulde_navn" aria-describedby="fuldenavn-error" required />
+                <p class="error-message" id="fuldenavn-error">Please enter a value</p>
               </div>
 
               <div class="form-group">
                 <label for="email"> Email</label>
-                <input placeholder="skriv her..." type="email" name="email" id="email" required />
-                <p class="error-message">Please enter a value</p>
+                <input placeholder="skriv her..." type="email" name="email" id="email" aria-describedby="email-error" required />
+                <p class="error-message" id="email-error">Please enter a value</p>
               </div>
 
               <div class="form-group">
                 <label for="adresse"> Adresse</label>
-                <input placeholder="skriv her..." type="text" name="adresse" id="adresse" required />
-                <p class="error-message">Please enter a value</p>
+                <input placeholder="skriv her..." type="text" name="adresse" id="adresse" aria-describedby="adresse-error" required />
+                <p class="error-message" id="adresse-error">Please enter a value</p>
               </div>
 
               <div class="date">
                 <label for="dato">Dato du mistede din nøgle</label>
-                <input type="date" name="dato" id="dato" value="0000-00-00" min="2025-01-01" max="2025-31-12" required />
+                <input type="date" name="dato" id="dato" value="0000-00-00" min="2025-01-01" max="2025-31-12" aria-describedby="dato-error" required />
+                <p class="error-message" id="dato-error">Please enter a value</p>
                 <!-- <label for="vedikkedato">Ved ikke hvornår jeg mistede min nøgle</label> -->
                 <!-- <input type="checkbox" name="vedikke" id="vedikke" /> -->
               </div>
@@ -82,7 +83,7 @@
               <div class="form-group">
                 Hvilken slags nøgle har du?
                 <label for="klassisk_nogle">
-                  <input type="radio" name="nogle_type" id="klassisk_nogle" value="klassisk_nogle" required />
+                  <input type="radio" name="nogle_type" id="klassisk_nogle" value="klassisk_nogle" aria-describedby="nogletype-error" required />
                   Klassisk nøgle
                 </label>
               </div>
@@ -92,12 +93,13 @@
                   <input type="radio" name="nogle_type" id="elektronisk_chip" value="elektronisk_chip" required />
                   elektronisk chip
                 </label>
+                <p class="error-message" id="nogletype-error">Please choose one</p>
               </div>
 
               <div class="form-group">
                 <label for="nogle_farve"> Hvilken farve er din nøgle?</label>
                 Vælg farve:
-                <select name="nogle_farve" id="nogle_farve" required>
+                <select name="nogle_farve" id="nogle_farve" aria-describedby="noglefarve-error" required>
                   <option value="grey">Grå</option>
                   <option value="black">Sort</option>
                   <option value="gold">Guld</option>
@@ -109,13 +111,14 @@
                   <option value="red">Rød</option>
                   <option value="orange">Orange</option>
                 </select>
+                <p class="error-message" id="noglefarve-error">Please choose one</p>
               </div>
 
               <div class="form-group">
                 Har du vedhæng på dit nøglebund?
 
                 <label for="ja">
-                  <input type="radio" name="vedhaeng" id="ja" value="ja" required />
+                  <input type="radio" name="vedhaeng" id="ja" value="ja" aria-describedby="vedhaeng-error" required />
                   Ja
                 </label>
               </div>
@@ -125,11 +128,15 @@
                   <input type="radio" name="vedhaeng" id="nej" value="nej" required />
                   Nej
                 </label>
+                <p class="error-message" id="vedhaeng-error">Please choose one</p>
               </div>
 
               <div class="form-group">
-                <label for="beskriv"> Hvis ja beskriv her: </label>
-                <textarea placeholder="Skriv her..." name="beskriv" id="beskriv" required></textarea>
+                <div id="beskriv-container" class="hidden">
+                  <label for="beskriv"> Hvis ja beskriv her: </label>
+                  <textarea rows="4" cols="50" placeholder="Skriv her..." name="beskriv" id="beskriv" aria-describedby="beskriv-error" required></textarea>
+                  <p class="error-message" id="beskriv-error">please enter a value</p>
+                </div>
               </div>
             </fieldset>
 
