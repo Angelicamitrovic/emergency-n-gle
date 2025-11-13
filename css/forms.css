@@ -40,8 +40,8 @@ input {
 }
 
 button {
-  border: 1px solid #000;
-  background-color: #000;
+  /* border: 1px solid #000;
+  background-color: #000; */
   color: #fff;
   border-radius: 6px;
   padding: 0.25rlh 0.5rlh;
@@ -142,6 +142,12 @@ button {
   background-color: #ff4b00;
   margin-top: 10px;
   font-family: Rubik, ui-sans-serif;
+  padding-right: 100px;
+  padding-left: 100px;
+}
+.flexbox {
+  display: flex;
+  justify-content: center;
 }
 
 button:after {
