@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="css/layout.css" />
     <link rel="stylesheet" href="css/burger.css" />
     <link rel="stylesheet" href="css/cards.css" />
-    <link rel="stylesheet" href="css/form.css" />
+    <link rel="stylesheet" href="css/forms.css" />
     <link rel="icon" type="image/png" href="img/fav.png" />
     <title>Emergency Site</title>
   </head>
@@ -34,18 +34,135 @@
     </header>
 
     <main>
-      <h1>INDBERET</h1>
+      <h1>Indberet din mistet husnøgle</h1>
       <section id="form-section">
         <article id="form-info">
-          <h2>Overskrift</h2>
-          <p>Tekst</p>
+          <h2 id="overskrift_register">Mistet din husnøgle?</h2>
+          <!-- <p>Udfyld fomularen her, så kontakter vi dig hvis vi finder din nøgle.</p> -->
         </article>
-        <form id="webform"></form>
+
+        <form aria-label="Emergency Site form" id="webform">
+          <div>
+            <!-- <fieldset> -->
+            <legend>
+              <h2>Hvem er du?</h2>
+            </legend>
+
+            <div class="form-group">
+              <label for="fulde_navn">Fulde navn</label>
+              <input placeholder="skriv her..." type="text" name="fulde_navn" id="fulde_navn" aria-describedby="fuldenavn-error" required />
+              <p class="error-message" id="fuldenavn-error">Please enter a value</p>
+            </div>
+
+            <div class="form-group">
+              <label for="email"> Email</label>
+              <input placeholder="skriv her..." type="email" name="email" id="email" aria-describedby="email-error" required />
+              <p class="error-message" id="email-error">Please enter a value</p>
+            </div>
+
+            <div class="form-group">
+              <label for="adresse"> Adresse</label>
+              <input placeholder="skriv her..." type="text" name="adresse" id="adresse" aria-describedby="adresse-error" required />
+              <p class="error-message" id="adresse-error">Please enter a value</p>
+            </div>
+
+            <div class="date">
+              <label for="dato">Dato du mistede din nøgle</label>
+              <input type="date" name="dato" id="dato" value="0000-00-00" min="2025-01-01" max="2025-31-12" aria-describedby="dato-error" required />
+              <p class="error-message" id="dato-error">Please enter a value</p>
+              <!-- <label for="vedikkedato">Ved ikke hvornår jeg mistede min nøgle</label> -->
+              <!-- <input type="checkbox" name="vedikke" id="vedikke" /> -->
+            </div>
+            <!-- </fieldset> -->
+          </div>
+
+          <div>
+            <!-- <fieldset> -->
+            <legend><h2>Beskriv din nøgle</h2></legend>
+
+            <div class="form-group">
+              Hvilken slags nøgle har du?
+              <label for="klassisk_nogle">
+                <input type="radio" name="nogle_type" id="klassisk_nogle" value="klassisk_nogle" aria-describedby="nogletype-error" required />
+                Klassisk nøgle
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label for="elektronisk_chip">
+                <input type="radio" name="nogle_type" id="elektronisk_chip" value="elektronisk_chip" required />
+                elektronisk chip
+              </label>
+              <p class="error-message" id="nogletype-error">Please choose one</p>
+            </div>
+
+            <div class="form-group">
+              <label for="nogle_farve"> Hvilken farve er din nøgle?</label>
+              Vælg farve:
+              <select name="nogle_farve" id="nogle_farve" aria-describedby="noglefarve-error" required>
+                <option value="grey">Grå</option>
+                <option value="black">Sort</option>
+                <option value="gold">Guld</option>
+                <option value="white">Hvid</option>
+                <option value="blue">Blå</option>
+                <option value="yellow">Gul</option>
+                <option value="green">Grøn</option>
+                <option value="purple">Lilla</option>
+                <option value="red">Rød</option>
+                <option value="orange">Orange</option>
+              </select>
+              <p class="error-message" id="noglefarve-error">Please choose one</p>
+            </div>
+
+            <div class="form-group">
+              Har du vedhæng på dit nøglebund?
+
+              <label for="ja">
+                <input type="radio" name="vedhaeng" id="ja" value="ja" aria-describedby="vedhaeng-error" required />
+                Ja
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label for="nej">
+                <input type="radio" name="vedhaeng" id="nej" value="nej" required />
+                Nej
+              </label>
+              <p class="error-message" id="vedhaeng-error">Please choose one</p>
+            </div>
+
+            <div class="form-group">
+              <div id="beskriv-container" class="hidden">
+                <label for="beskriv"> Hvis ja beskriv her: </label>
+                <textarea rows="4" cols="50" placeholder="Skriv her..." name="beskriv" id="beskriv" aria-describedby="beskriv-error" required></textarea>
+                <p class="error-message" id="beskriv-error">please enter a value</p>
+              </div>
+            </div>
+            <!-- </fieldset> -->
+
+            <div class="flexbox">
+              <button>Indsend</button>
+            </div>
+          </div>
+        </form>
       </section>
       <section id="form-summary">
-        <h2>Summary</h2>
+        <h2>Opsummering</h2>
         <article>
-          <p class="placeholder">Opsummering</p>
+          <!-- <p class="placeholder">Opsummering</p> -->
+
+          <section>
+            <div>
+              <p>Fulde navn: <span id="fulde_navn_output"></span></p>
+              <p>Email: <span id="email_output"></span></p>
+              <p>Adresse: <span id="adresse_output"></span></p>
+              <p>Dato: <span id="dato_output"></span></p>
+              <p>Nøgle: <span id="nogle_type_output"></span></p>
+              <p>Farve: <span id="nogle_farve_output"></span></p>
+              <p>Vedhæng: <span id="vedhaeng_output"></span></p>
+              <p>Beskriv: <span id="beskriv_output"></span></p>
+            </div>
+          </section>
         </article>
       </section>
     </main>
@@ -76,6 +193,7 @@
       </nav>
     </footer>
     <script src="js/burger.js"></script>
+    <script src="js/register.js"></script>
     <!-- <script src="js/main.js"></script> -->
   </body>
 </html>
