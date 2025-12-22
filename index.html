@@ -19,6 +19,8 @@
       <nav>
         <div id="logotype-wrapper" class="logo">
           <a href="index.html"> LOGO-TYPE </a>
+
+          <button id="toggle">toggle</button>
         </div>
         <ul class="menu">
           <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
@@ -45,44 +47,143 @@
         <article class="daily_card">
           <img src="" alt="teaser_img" />
           <div class="daily_text">
-            <h2>Teaser</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat
-              magnam ducimus ea, sed minima asperiores.
-            </p>
-            <a href="" class="cta_btn">Se mere</a>
+            <h2>NÆRKONTAKT</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat magnam ducimus ea, sed minima asperiores.</p>
+            <a href="instruction.html" class="cta_btn">Se mere</a>
           </div>
         </article>
         <article class="daily_card">
           <img src="" alt="teaser_img" />
           <div class="daily_text">
-            <h2>Teaser</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat
-              magnam ducimus ea, sed minima asperiores.
-            </p>
-            <a href="" class="cta_btn">Se mere</a>
+            <h2>Har du mistet din nøgle?</h2>
+            <p>Indberet din mistede husnøgle her: så vil vi kontakte dig så snart vi finder den.</p>
+            <a href="register.html" class="cta_btn">Se mere</a>
           </div>
         </article>
       </section>
       <section id="breaking">
         <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
+          <h3>Nøglefinders til undsætning!</h3>
+          <p>Kældermændene redder teenagernes nøgler.</p>
+          <img src="img/nøglefinder_result.webp" alt="news_img" />
+          <button popovertarget="popup" class="cta_btn" href="">Læs mere</button>
+
+          <div id="popup" popover>
+            <button popovertarget="popup" class="close-button">&times;</button>
+            <img src="img/nøglefinder_result.webp" alt="news_img" />
+
+            <h3>Nøglefinders til undsætning: Kældermændene redder teenagernes nøgler.</h3>
+            <p>
+              På Nørrebro har en anonym kælder på Rantzausgade fået ny betydning for byens forældre og teenagere. Bag en tung dør og et håndskrevet skilt står medlemmerne af Find Min Nøgle Forbund klar — en gruppe selvudnævnte “nøglefinders”, der har
+              gjort det til deres mission at samle de hundredvis af tabte nøgler, der flyder rundt i bydelen. “Vi startede bare med at samle de nøgler, vi fandt på gaden,” fortæller Erik Kristiansen. “Men da bunken voksede, lavede vi et system. Nu
+              kalder vi det 'nøgle-vandrehjemmet'. Her bor alle nøgler, til de bliver genforenet med deres ejere.”
+            </p>
+
+            <h4>Kø foran kælderen</h4>
+            <p>
+              Kø foran kælderen Hver eftermiddag danner der sig en kø udenfor kælderen. Teenagere i hættetrøjer og oversize vintagejakker venter tålmodigt på at komme ind.? “Jeg tror, min nøgle ligger herinde et sted,” siger 15-årige Laura, mens hun
+              holder sin cykel og kigger ned ad trappen. “Jeg tabte den i Assistensparken i sidste uge. Min mor nægter at betale for en låsesmed igen.” Indenfor bugner kælderen af nøgler. De hænger på snore, ligger i plastkasser og er mærket med
+              farverige sedler: “Fundet ved Blågårds Plads”, “Metro Nørrebro Station”, “Ukendt kædenøgle - mulig cykel?”. EK griner, da han viser rundt. “Vi siger, at hver nøgle har sin egen historie. Nogle har ligget i sne, andre i sol. Men alle har
+              en chance for at finde hjem.”
+            </p>
+            <h4>Et seriøst problem med et glimt i øjet</h4>
+            <p>
+              Ifølge Find Min Nøgle Forbund er nøglekaosset blevet så stort, at de nu samarbejder med lokale boligforeninger og skoler. “Vi har endda fået henvendelser fra forældre, der vil lave nøglekurser - sådan holder du styr på dit metal',”
+              siger EK med et grin. Men bag humoren ligger et reelt problem. Låsesmede i København melder om stigende efterspørgsel, og flere forældre fortæller, at de bruger tusindvis af kroner hvert år på nye låse. “Det er blevet en del af
+              hverdagen. Vi får beskeder som: "Mit barn har igen mistet nøglen - er den mon i kælderen hos EK?,” fortæller en frivillig.
+            </p>
+
+            <h4>Undgå køen</h4>
+            <p>
+              Forbundet har nu lanceret en digital løsning: “Meld din nøgle savnet her”, står der på deres hjemmeside. En simpel formular, hvor du kan uploade billede, beskrivelse og sted, hvor nøglen sidst blev set. “Vi prøver at modernisere
+              nøglekulturen,” siger EK. “Forhåbentlig behøver de unge ikke stå i kø i timevis bare for at finde vejen hjem til aftensmaden.” Og måske er det netop dét, der gør “nøgle-vandrehjemmet” til mere end bare en kælder. Det er et symbol på
+              København i miniformat: lidt kaos, lidt kreativitet — og masser af nøgler til fællesskabet.
+            </p>
+            <button popovertarget="popup" class="cta_btn">luk</button>
+          </div>
         </article>
         <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
+          <h3>Sådan overlever du nøglekaosset:</h3>
+          <p>Step by step guide til når du mister nøglen....</p>
+          <img src="img/stepbystep_result.webp" alt="news_img" />
+          <button popovertarget="popup2" class="cta_btn" href="">Læs mere</button>
+
+          <div id="popup2" popover>
+            <button popovertarget="popup2" class="close-button">&times;</button>
+            <img src="img/stepbystep_result.webp" />
+            <h3>Sådan overlever du nøglekaosset</h3>
+            <p>
+              Når panikken rammer, og du står foran din opgang på Nørrebro uden en nøgle i lommen, er der kun ét spørgsmål tilbage: Hvad gør jeg nu? Bare rolig — vi har lavet en trin-for-trin-guide, der hjælper dig sikkert gennem nøglekrisen (uden at
+              miste hovedet - eller forældrenes tillid).
+            </p>
+
+            <h4><strong>Step 1: Vær helt sikker på, at din nøgle faktisk er væk </strong></h4>
+            <p>
+              Det lyder banalt, men 4 ud af 5 “nøglekriser” viser sig at være falsk alarm. Tjek tasken. Tjek lommen. Tjek tasken igen. Kig i jakken, hætten, cykelkurven, skoletasken, under penalhuset. Og så - tjek én gang til. Mange nøgler dukker op
+              præcis dér, hvor man “allerede har kigget”.
+            </p>
+            <h4><strong>Step 2:Tjek igen (seriøst)</strong></h4>
+            <p>Det her er ikke et sjovt punkt - det er bare nødvendigt. Du vil ikke være personen, der melder din nøgle savnet for derefter at finde den i jakkelommen på vej ud ad døren.</p>
+            <h4><strong>Step 3: Okay, den er væk - nu handler du</strong></h4>
+            <p>
+              Gå til den officielle formular: [Meld din nøgle savnet her] (så slipper du for at stå i kø i EK's kælder). Jo hurtigere du registrerer, hvor og hvornår den forsvandt, jo større er chancen for, at en af byens “nøglefinders” allerede har
+              samlet den op.
+            </p>
+            <h4><strong>Step 4: Break the bad news</strong></h4>
+            <p>
+              Dette trin kræver mod. At fortælle sine forældre, at man har mistet nøglen, kan føles som at bekende en forbrydelse. Vælg tidspunkt med omhu. Ikke mens de er stressede, ikke midt i madlavningen. Start med en sætning som: “Jeg har en
+              lidt dum nyhed… men jeg har styr på det.” Det signalerer ansvar, og du undgår unødvendig drama.
+            </p>
+            <h4><strong>Step 5: Forbered din redningsplan</strong></h4>
+            <p>
+              Indtil nøglen (forhåbentlig) dukker op, kan du: Lave en midlertidig aftale med en nabo eller ven, der har ekstranøgle. Tjek mulighederne for nøglebrik, nøgletracker eller AirTag - teknologi er din ven. Og vigtigst: Sy lommerne i dit
+              genbrugstøj. Det kan redde dig fra næste nøglekrise.
+            </p>
+
+            <p>
+              Bonus: Sådan undgår du nøglekaos i fremtiden Lav et fast “nøglested”. Tasken, venstre lomme, karabinhage på jakken - samme sted, hver dag. Din fremtidige selv vil takke dig. Københavns “Find Min Nøgle Forbund” fortæller, at de modtager
+              op mod 80 nøgler om ugen - de fleste fra teenagere. Så hvis du allerede står foran døren uden adgang, er du langt fra alene. Bare husk: panik hjælper ikke. Plan gør.
+            </p>
+            <button popovertarget="popup" class="cta_btn">luk</button>
+          </div>
         </article>
+
         <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
+          <h3>Nøglerne til konflikten:</h3>
+          <p>Forældre låser døren - teenagere låses ude".</p>
+          <img src="img/Surforælder_result.webp" alt="news_img" />
+          <button popovertarget="popup3" class="cta_btn" href="">Læs mere</button>
+
+          <div id="popup3" popover>
+            <button popovertarget="popup3" class="close-button">&times;</button>
+            <img src="img/Surforælder_result.webp" alt="news_img" />
+            <h3>“Nøglerne til konflikten: Forældre låser døren - teenagere låses ude”</h3>
+            <p>
+              På Nørrebro og i resten af København raser en uventet debat: Skal forældre låse døren, når teenageren igen har mistet sine nøgler – eller skal de åbne og sige "velkommen hjem"? I flere lokale Facebook-grupper flyder kommentarsporene
+              over. Nogle forældre mener, det er på tide, de unge lærer ansvar. Andre kalder det småligt – og direkte farligt – at lade en 15-årig stå udenfor klokken 22 en hverdagsaften.
+            </p>
+
+            <h4><strong>"Vi låser døren. Basta.” </strong></h4>
+            <p>
+              “Hvis man er gammel nok til at rende rundt med vennerne, er man også gammel nok til at passe på sine ting.” skriver en mor fra Stefansgade. Men det synspunkt falder ikke i god jord hos alle. 16-årige Amina fortæller, at hun stod en time
+              foran opgangen en regnfuld tirsdag, fordi hun havde tabt nøglerne i metroen. “Jeg ringede og skrev, men mine forældre sagde bare, jeg måtte lære af det. Jeg ville bare gerne hjem og spise aftensmad,” siger hun.
+            </p>
+
+            <h4><strong>Forældrenes frustration - og teenagernes forsvar</strong></h4>
+            <p>
+              Ifølge flere forældre handler det ikke om straf, men om at give de unge et virkelighedstjek. “Det er ikke et fængsel. Men de skal forstå, at man ikke bare kan smide sine nøgler væk hver uge,” siger faren til to fra Nordvest. Men andre
+              peger på, at det ikke hjælper at skælde ud. “Vi skal huske, at de her børn vokser op i en travl og digital hverdag. Måske er løsningen ikke hårdere regler, men smartere løsninger – nøglebrikker, apps, eller bare en ekstra kopi hos
+              naboen,” foreslår en forælder i debatgruppen “København ForældreNet”.
+            </p>
+
+            <h4><strong>Et generationsspørgsmål?</strong></h4>
+            <p>
+              Nøgleproblemet handler måske om mere end bare metal og døre. Det handler om tillid, ansvar – og lidt generationskultur. De unge bevæger sig i en genbrugskultur, hvor lommerne er hullede og nøglerne løse. Forældrene kommer fra en tid,
+              hvor man fik skældud, hvis man tabte sin cykelnøgle én gang. Og midt i det hele står de – bogstaveligt talt – udenfor. “Jeg forstår godt, de bliver sure. Men jeg bliver ikke mere ansvarlig af at stå ude i kulden,” siger 17-årige Jonas,
+              der nu har sat en AirTag på sin nøgle. Hvad nu?
+            </p>
+            <button popovertarget="popup3" class="cta_btn">luk</button>
+          </div>
         </article>
       </section>
     </main>

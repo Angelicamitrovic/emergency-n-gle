@@ -1,6 +1,7 @@
 :root {
   /* Colours */
-  --color-bg: #fceb94; /* page background /*
+  color-scheme: light;
+  --color-bg: light-dark (#fceb94, #707070);  /* page background /*
 
   /* Header */
   --color-head-bg: #ff4b00;
@@ -41,7 +42,7 @@
   --color-cta-card-bg: #ff4b00;
   /* news-cards */
   --color-news-bg: #fffae2;
-  --color-news-bg-inverted: #dbe2f5;
+  --color-news-bg-inverted: light-dark(#dbe2f5, #272727);
   --color-cta-newscard-bg: #ffa680;
   --color-cta-newscard-bg-inverted: #6f90eb;
 
